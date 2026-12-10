@@ -17,7 +17,7 @@
   align-items: center;
   gap: 24px;
   font-size: 0.82rem;
-  a:not(.footer__top):hover { color: var(--blue-soft); }
+  a:not(.footer__top):hover { color: var(--link); }
 }
 .footer__top {
   display: grid;
@@ -26,6 +26,6 @@
   height: 38px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--btn-from), var(--btn-to));
-  color: #fff;
+  color: var(--btn-text);
 }
 @media (max-width: 720px) { .footer__inner { justify-content: center; text-align: center; padding: 20px 24px; } }

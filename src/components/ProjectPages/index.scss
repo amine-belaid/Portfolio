@@ -96,7 +96,7 @@
   aspect-ratio: 16 / 10;
   border-radius: 18px;
   border: 1px solid var(--line);
-  background: linear-gradient(160deg, #0369a1, var(--ocean-b));
+  background: linear-gradient(160deg, var(--ocean-a), var(--ocean-b));
   box-shadow: 0 24px 60px var(--glow-shadow);
   img { width: 100%; height: 100%; object-fit: cover; display: block; }
 }
@@ -122,7 +122,7 @@
   gap: 7px;
   padding: 5px 12px;
   border-radius: 999px;
-  background: rgba(4, 30, 50, 0.72);
+  background: rgba(0, 0, 0, 0.72);
   color: #fff;
   font-size: 0.75rem;
   font-weight: 600;
@@ -226,7 +226,7 @@
   overflow: hidden;
   border-radius: 24px;
   border: 1px solid var(--line);
-  background: linear-gradient(160deg, #0369a1, var(--ocean-b));
+  background: linear-gradient(160deg, var(--ocean-a), var(--ocean-b));
   box-shadow: 0 24px 60px var(--glow-shadow);
 }
 .pj-gallery__open {
@@ -256,7 +256,7 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: rgba(4, 30, 50, 0.6);
+  background: rgba(0, 0, 0, 0.6);
   color: #fff;
   font-size: 0.85rem;
   opacity: 0;
@@ -276,10 +276,10 @@
   border-radius: 50%;
   border: 0;
   background: rgba(255, 255, 255, 0.92);
-  color: #0a2540;
+  color: #0a0a0a;
   font-size: 1rem;
   cursor: pointer;
-  box-shadow: 0 8px 24px rgba(3, 40, 70, 0.3);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
   transition: transform 0.2s;
   &:hover { transform: translateY(-50%) scale(1.08); }
   &.is-prev { left: 16px; }
@@ -291,7 +291,7 @@
   bottom: 16px;
   padding: 5px 13px;
   border-radius: 999px;
-  background: rgba(4, 30, 50, 0.72);
+  background: rgba(0, 0, 0, 0.72);
   color: #fff;
   font-size: 0.78rem;
   font-weight: 600;
@@ -330,7 +330,7 @@
   background: transparent;
   color: #fff;
   overflow: visible;
-  &::backdrop { background: rgba(3, 20, 35, 0.86); backdrop-filter: blur(6px); }
+  &::backdrop { background: rgba(0, 0, 0, 0.86); backdrop-filter: blur(6px); }
   > img { display: block; max-width: 100%; max-height: 84vh; margin: 0 auto; border-radius: 14px; object-fit: contain; }
 }
 .pj-lightbox__close {

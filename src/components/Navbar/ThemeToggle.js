@@ -16,7 +16,7 @@ const ThemeToggle = () => {
       /* storage can be blocked; the theme still works for this visit */
     }
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'light' ? '#eaf6ff' : '#04111c');
+    if (meta) meta.setAttribute('content', theme === 'light' ? '#ffffff' : '#000000');
   }, [theme]);
 
   const next = theme === 'dark' ? 'light' : 'dark';

@@ -30,8 +30,8 @@
   p {
     height: 7px;
     border-radius: 4px;
-    background: linear-gradient(90deg, #38bdf8, rgba(56, 189, 248, 0.25));
-    &:nth-child(even) { background: linear-gradient(90deg, #7dd3fc, rgba(125, 211, 252, 0.2)); }
+    background: linear-gradient(90deg, #e4e4e7, rgba(255, 255, 255, 0.25));
+    &:nth-child(even) { background: linear-gradient(90deg, #a1a1aa, rgba(255, 255, 255, 0.2)); }
   }
 }
 
